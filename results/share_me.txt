@@ -1,98 +1,98 @@
-RUN SUMMARY 2026-12-09
+RUN SUMMARY 2026-12-10
 
 SITES
-linkedin: 439 jobs from 26/40 searches (used)
-indeed: 462 jobs from 37/40 searches (used)
+linkedin: 392 jobs from 24/40 searches (used)
+indeed: 471 jobs from 39/40 searches (used)
 bayt: 0 jobs from 0/4 searches (skipped)
 google: 0 jobs from 0/4 searches (skipped)
 glassdoor: 0 jobs from 0/4 searches (skipped)
 zip_recruiter: 0 jobs from 0/4 searches (skipped)
 
 FILTERS
-Total after removing duplicates: 745
-Dropped for missing role keyword: 109
-Dropped for seniority: 26
-Dropped for employment type: 14
-Dropped for exclude words: 85
-Rescued to MAYBE (exclude word but tech title): 8
-Dropped, score 0 (no evidence): 151
-Moved to MAYBE list (score 1-3): 260
-Strong matches before merging repeats: 100
-Merged repeated jobs: 11
-Final strong matches: 89
-Final maybe list: 248
-  Priority companies: 13
-  Industry verified: 68
-  Score 5 or more: 79
+Total after removing duplicates: 682
+Dropped for missing role keyword: 92
+Dropped for seniority: 20
+Dropped for employment type: 15
+Dropped for exclude words: 74
+Rescued to MAYBE (exclude word but tech title): 10
+Dropped, score 0 (no evidence): 154
+Moved to MAYBE list (score 1-3): 232
+Strong matches before merging repeats: 95
+Merged repeated jobs: 8
+Final strong matches: 87
+Final maybe list: 220
+  Priority companies: 7
+  Industry verified: 69
+  Score 5 or more: 74
 
-REGIONS (strong matches): USA 59, Canada 20, UAE 9, Qatar 1
-SCORES: 10:2, 9:8, 8:3, 7:7, 6:39, 5:20, 4:10
+REGIONS (strong matches): USA 55, Canada 12, UAE 10, KSA 5, Qatar 3, Other 2
+SCORES: 9:7, 7:10, 6:41, 5:16, 4:13
 
 TOP 15 (score | title | workplace | company | location)
-10 | Public Cloud Operations Lead | Onsite | Rogers Communicatio… | Brampton, Ontario, …
-10 | Data Center Project Manager | Onsite | Microsoft | Toronto, ON, Canada
+9 | Data Center Program Manager | Onsite | Microsoft | Fayetteville, GA, U…
+9 | Network Implementation Program Manager | Onsite | AT&T | Dallas, TX, USA
+9 | Data Center Security Manager (Saudi Nat… | Onsite | Amazon Web Services… | Riyadh, Riyadh, Sau…
+9 | Data Center Build Program Manager | Onsite | Microsoft | Fayetteville, GA, U…
 9 | Service Delivery Manager-STR/ENT | Onsite | T-Mobile | Parsippany, NJ, USA…
-9 | Delivery Engineering Strategy and Opera… | Onsite | Google | Austin, TX, USA
 9 | Major Incident Manager | Hybrid | Verizon | Cary, NC, USA
-9 | Technical Infrastructure Program Manage… | Onsite | Amazon Web Services… | Seattle, WA, USA
 9 | Crisis and Resilience Regional Manager,… | Onsite | Google | Dubai, DU, United A…
-9 | Manager, Technical Program Management, … | Onsite | Google | Atlanta, GA, USA
-9 | Data Center Program Manager | Onsite | Microsoft | Mt Pleasant, WI, USA
-9 | Business Operations Data Center Program… | Onsite | Microsoft | Dallas, TX, USA
-8 | Escalation Manager | Onsite | Salesforce | Indianapolis, IN, U…
-8 | Data Center Services Manager | Onsite | Google | New Florence, MO, U…
-8 | Network Development Manager, Amazon Ded… | Onsite | Amazon Web Services… | Denver, CO, USA
-7 | Global Program engineer Manager - Data … | Onsite | Eaton | Dubai, Dubai, Unite…
-7 | Service Delivery Manager | Onsite | Capgemini | Toronto, ON, Canada…
+7 | Lead Site Reliability Engineer,AWS Data… | Onsite | TAT IT Technolgies | Dubai, Dubai, Unite…
+7 | Network Operations Center Sr. Manager -… | Onsite | Syntys | Doha, Qatar
+7 | Cloud and Security Operations Manager | Remote | Wesdome Gold Mines | Toronto, ON, Canada…
+7 | Global Program engineer Manager - Data … | Hybrid | Eaton | Dubai, Dubai, Unite…
+7 | Operations Manager, Distributed Cloud —… | Onsite | Oracle | Dubai, Dubai, Unite…
+7 | Service Delivery Manager | Onsite | Avanade | Toronto, Ontario, C…
+7 | IT Service Delivery Lead (Nas Neuron) | Onsite | The Cigna Group | Dubai, Dubai, Unite…
+7 | Senior Advisor, Data Center Cabling Pro… | Onsite | Dell Technologies | Riyadh Region
 
 LOWEST 8 STRONG MATCHES
-4 | Cyber Security Delivery Manager | Onsite | Ascend Federal Cred… | Verified
-4 | Service Delivery Director | Onsite | iOPEX Technologies | Unverified
+4 | Senior Technical Incident Manager | Onsite | Qube Research & Tec… | No match in text
+4 | AMS Service Delivery Manager | Onsite | Peloton Consulting … | Unverified
 4 | Senior Manager, Incident Response & Coo… | Hybrid | PayPal | No match in text
+4 | Senior Customer Delivery Manager | Onsite | Computacenter | Unverified
 4 | Senior Manager Infrastructure Service D… | Onsite | Health Care Service… | Unverified
 4 | Senior Service Delivery Manager | Onsite | Nscale | Unverified
-4 | Senior Incident Manager, Prime Video | Onsite | Prime Video & Amazo… | Unverified
+4 | Director, Global IT Service Delivery | Onsite | STERIS | Unverified
 4 | IT Director of Service Delivery | Onsite | Kforce Inc | Unverified
-4 | OSP Program Manager | Onsite | Lightpath | Unverified
 
 TOP 10 MAYBE (score | title | workplace | company | why)
+7 | Senior Engagement Manager, Professional… | Onsite | Amazon Web Services… | score 3 below 4
+7 | Sr Technical Project Manager (Unit 42 C… | Remote | Palo Alto Networks | score 3 below 4
+7 | Sr Engagement Manager | Gestionnaire se… | Onsite | Amazon Web Services… | score 3 below 4
+7 | Gestionnaire de Mandats | Engagement Ma… | Onsite | Amazon Web Services… | score 3 below 4
 7 | Assistant Manager, Security Operations … | Onsite | Commercial Bank of … | exclude word 'assistant' but title has a tech word
 7 | Lease Delivery Program Manager | Onsite | Microsoft | score 3 below 4
-7 | Senior Technical Project Manager | Onsite | TELUS Health | score 3 below 4
-7 | Senior Manager, Critical Facility Opera… | Onsite | Bell | score 3 below 4
-7 | Senior Engagement Manager, Professional… | Onsite | Amazon Web Services… | score 3 below 4
+6 | Global Account Director, Commercial - C… | Onsite | DSV | exclude word 'construction' but title has a tech word
+6 | Major Incident Manager, Assistant Vice … | Onsite | State Street | exclude word 'assistant' but title has a tech word
 6 | CQ10107- Oracle Cloud Sales Manager – D… | Onsite | Conneqtion Group | exclude word 'sales' but title has a tech word
-6 | Senior Manager - VEC Project Engagement | Remote | Verizon | score 3 below 4
-6 | Manager/Business Performance Management | Onsite | etisalat UAE | score 2 below 4
-6 | Head of Logistics & Partner Network | Onsite | Atheer Connectivity | exclude word 'logistics' but title has a tech word
-6 | Head of Logistics & Partner Network | Onsite | Atheer ACT | exclude word 'logistics' but title has a tech word
+6 | Delivery Practice Manager, FedFin | Onsite | Amazon Web Services… | score 3 below 4
 
 DROPPED SAMPLES (to check nothing good is lost)
-- missing role: 109 total; examples:
-    ضابط أول- مركز التحكم | Onsite | The Roads and Trans… | missing role keyword
-    Cybercrime Investigator, Cybercrime & S… | Onsite | Scotiabank | missing role keyword
-    BIM Engineer - Civil | Onsite | Switzel Internation… | missing role keyword
-    Senior Developer | Remote | Rogers Communicatio… | missing role keyword
-    Safety Coordinator | Onsite | The State Group | missing role keyword
-    Senior GRC Engineer (Hybrid) | Hybrid | Homebase | missing role keyword
-- seniority: 26 total; examples:
-    Project Architect / BIM Coordinator (Sa… | Onsite | Omrania- عمرانية | no seniority word i…
+- missing role: 92 total; examples:
+    Senior DevOps Engineer | Hybrid | Neolyn Technology | missing role keyword
+    Associate - ICT,Security and Smart - "H… | Onsite | Ramboll | missing role keyword
+    Chemistry Technician | Onsite | Element Materials T… | missing role keyword
+    Knowledge Analyst - Real Estate | Onsite | McKinsey & Company | missing role keyword
+    Specialist AMOS | Onsite | Riyadh Air | missing role keyword
+    Technical Support Supervisor | Onsite | Telvero | missing role keyword
+- seniority: 20 total; examples:
+    Specialist, Dealer Network | Hybrid | Element Fleet Manag… | no seniority word i…
+    Residential Customer Care Supervisor | Onsite | Socket Fiber | no seniority word i…
+    Oracle Cloud Infrastructure Administrat… | Hybrid | Grupo AXO | no seniority word i…
     Network Management Engineer | Onsite | Hydro One | no seniority word i…
-    Project Architect / BIM Coordinator (Sa… | Onsite | Omrania | no seniority word i…
-    Human Resources Coordinator | Onsite | CIK Telecom Inc. | no seniority word i…
-    Communications Technology Access Progra… | Remote | State of Colorado | no seniority word i…
-    Integration Engineer Graduate - KSA CSS… | Onsite | Ericsson | no seniority word i…
-- exclude word: 85 total; examples:
-    Field Marketing Activation Manager | Onsite | Radisson Hotel Group | exclude word: marke…
-    General Manager – Specialty Coffee & Re… | Onsite | HUNDRED GROUP | exclude word: resta…
-    HR Manager - Arabic Speaker | Onsite | Dopamine Travel | exclude word: hr
-    Senior Lead Generation & Marketing Auto… | Onsite | Swisstech Consultin… | exclude word: marke…
-    Marketing Manager with CRM skills | Onsite | Deep Knowledge Group | exclude word: marke…
-    Assistant Store Manager – Retail | Onsite | ARIA HOLDING | exclude word: store
-- score 0: 151 total; examples:
-    UAE-Manager | Onsite | Apple | score 0: no role or…
-    Lead Facilities Officer - Space Managem… | Onsite | Qatar Airways | score 0: no role or…
-    Director of Business Development | Onsite | Marriott Internatio… | score 0: no role or…
-    Director of Programmatic Demand, US | Hybrid | Azerion | score 0: no role or…
-    Branch Head 2 / Department Head | Onsite | Toronto Public Libr… | score 0: no role or…
-    eTrading Engineering Lead | Onsite | HSBC | score 0: no role or…
+    Project Architect / BIM Coordinator (Sa… | Onsite | Egis Group | no seniority word i…
+    Project Architect / BIM Coordinator (Sa… | Onsite | Omrania- عمرانية | no seniority word i…
+- exclude word: 74 total; examples:
+    Sr. Manager, HR Information Technology | Remote | Crocs | exclude word: hr
+    Partner Sales Manager NCP, KSA | Remote | Mistral AI | exclude word: sales
+    VP Construction/ ETO Delivery | Onsite | The Planet Group | exclude word: const…
+    Supply Chain Project Manager | Onsite | FedEx | exclude word: suppl…
+    Business Sales & Delivery Leader-SAP | Onsite | IBM | exclude word: sales
+    E-Commerce Logistics Executive – Perfum… | Onsite | My Perfume Factory … | exclude word: logis…
+- score 0: 154 total; examples:
+    Customer Replenishment Manager Loblaw/S… | Remote | Kimberly-Clark | score 0: no role or…
+    Director of Partnerships and Business D… | Remote | Eleos Health | score 0: no role or…
+    Head of Business Process | Remote | Marsh Agency | score 0: no role or…
+    Senior Manager KBO Issuing & RAS Specia… | Onsite | Visa | score 0: no role or…
+    Senior Manager - Business Transformatio… | Onsite | EY | score 0: no role or…
+    Canadian Practice Manager, Regulatory E… | Onsite | SLR Consulting | score 0: no role or…
