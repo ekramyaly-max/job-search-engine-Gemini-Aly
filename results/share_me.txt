@@ -1,98 +1,98 @@
-RUN SUMMARY 2026-12-23
+RUN SUMMARY 2026-12-24
 
 SITES
-linkedin: 561 jobs from 33/40 searches (used)
-indeed: 415 jobs from 35/40 searches (used)
+linkedin: 548 jobs from 32/40 searches (used)
+indeed: 399 jobs from 34/40 searches (used)
 bayt: 0 jobs from 0/4 searches (skipped)
 google: 0 jobs from 0/4 searches (skipped)
 glassdoor: 0 jobs from 0/4 searches (skipped)
 zip_recruiter: 0 jobs from 0/4 searches (skipped)
 
 FILTERS
-Total after removing duplicates: 729
+Total after removing duplicates: 716
 Dropped for missing role keyword: 102
-Dropped for seniority: 21
-Dropped for employment type: 16
-Dropped for exclude words: 94
+Dropped for seniority: 20
+Dropped for employment type: 21
+Dropped for exclude words: 75
 Rescued to MAYBE (exclude word but tech title): 8
-Dropped, score 0 (no evidence): 149
-Moved to MAYBE list (score 1-3): 241
-Strong matches before merging repeats: 106
-Merged repeated jobs: 7
-Final strong matches: 99
-Final maybe list: 231
-  Priority companies: 4
-  Industry verified: 79
-  Score 5 or more: 86
+Dropped, score 0 (no evidence): 145
+Moved to MAYBE list (score 1-3): 250
+Strong matches before merging repeats: 103
+Merged repeated jobs: 6
+Final strong matches: 97
+Final maybe list: 239
+  Priority companies: 6
+  Industry verified: 74
+  Score 5 or more: 80
 
-REGIONS (strong matches): USA 53, Canada 32, UAE 6, Qatar 4, KSA 3, Other 1
-SCORES: 9:3, 8:1, 7:12, 6:49, 5:21, 4:13
+REGIONS (strong matches): USA 53, Canada 33, UAE 4, Qatar 3, KSA 3, Other 1
+SCORES: 9:5, 8:1, 7:12, 6:44, 5:18, 4:17
 
 TOP 15 (score | title | workplace | company | location)
+9 | Technical Program Manager II, Global Ne… | Onsite | Google | Addison, TX, USA
+9 | Senior ProServe Cloud Architect - Conne… | Onsite | Amazon Web Services | Atlanta, GA, USA
 9 | Fiber and Capacity Delivery Lead, Globa… | Onsite | Google | Thornton, CO, USA
-9 | Tech Infra Program Manager, Global Conn… | Onsite | Amazon Web Services… | Denver, CO, USA | S…
-9 | Technical Program Manager III, Data Cen… | Onsite | Google | New York, NY, USA
+9 | Tech Infra Program Manager, Global Conn… | Remote | Amazon Web Services… | Denver, CO, USA | S…
+9 | Technical Program Manager III, Data Cen… | Onsite | Google | Atlanta, GA, USA
 8 | Technical Success S&O Manager, Unified … | Onsite | Google | Chicago, IL, USA
-7 | Project Manager – Oracle Cloud & ERP Tr… | Hybrid | Q1 Technologies, In… | Doha, Qatar
-7 | Managed Services Support Lead | Onsite | Arc Compute | Toronto, Ontario, C…
+7 | Oracle Cloud Infra Project Manager | Hybrid | HireAlpha | Doha, Qatar
+7 | Senior ICT Project Manager | Onsite | Prime Gate | الدرعية, S01, Saudi…
+7 | Manager, Project (Telecommunications) | Onsite | Aecon Group Inc. | Toronto, Ontario, C…
+7 | Project Manager – Oracle Cloud & ERP Tr… | Onsite | Q1 Technologies, In… | Doha, Qatar
 7 | Enterprise Managed Services Leader | Onsite | BDO Canada | Toronto, Ontario, C…
 7 | Director, Cloud Delivery & Risk Managem… | Onsite | RBC | Toronto, ON, Canada
 7 | Team Leader - Managed Services | Remote | Convergint | Dubai, Dubai, Unite…
 7 | Manager Thermal Service Operations | Onsite | Vertiv | Mississauga, Ontari…
 7 | Incident & Problem Manager, Cloud Opera… | Onsite | Sectra | Mississauga, Ontari…
-7 | Senior Associate/Cybersecurity & Incide… | Onsite | Charles River Assoc… | Toronto, ON, Canada
-7 | Sr. Director, Network Operations | Onsite | McKesson | Mississauga, Ontari…
-7 | Enterprise Major Incident Manager | Onsite | Financial Services … | Toronto, Ontario, C…
-7 | Service Delivery Senior Engineer - Clou… | Hybrid | MEEZA QSTP | Doha, Qatar
 
 LOWEST 8 STRONG MATCHES
+4 | Cybersecurity Operations Manager | Onsite | Longo's | Verified
+4 | Senior Customer Delivery Manager | Onsite | Computacenter | Unverified
 4 | Head of Service Operations | Onsite | AppleOne Employment… | No match in text
 4 | Lead Major Incident Manager | Onsite | GSK | No match in text
-4 | Incident Manager | Onsite | Databricks | Unverified
+4 | Lead Incident Manager | Onsite | CGI | Unverified
 4 | Sr Director, Field Service Operations | Remote | SECURITAS TECHNOLOG… | No match in text
-4 | Service Delivery Manager - Commercial S… | Onsite | Central Bank | No match in text
-4 | Senior Incident Manager | Onsite | VLink Inc | Unverified
-4 | Principal Technical Program Manager - T… | Onsite | Blue Origin | Unverified
-4 | Sr Manager, IT Service Delivery | Onsite | Anteris Technologies | Unverified
+4 | Service Operations Manager | Onsite | CACI International … | Unverified
+4 | Service Operations Manager | Remote | CACI International | No match in text
 
 TOP 10 MAYBE (score | title | workplace | company | why)
-9 | Core Network & Autonomous Networks Tech… | Hybrid | Nokia | exclude word 'sales' but title has a tech word
+9 | Core Network & Autonomous Networks Tech… | Onsite | Nokia | exclude word 'sales' but title has a tech word
+7 | Manager - Global Customer Service Opera… | Onsite | Tata Communications | exclude word 'customer service' but title has a tech word
 7 | Critical Environment Program Manager | Onsite | Microsoft | score 3 below 4
 7 | Director, Delivery CX AI | Onsite | TELUS Digital | score 3 below 4
+6 | Manager- OPCOs and Adjacencies | Onsite | Ooredoo Group | score 2 below 4
+6 | Senior Manager Client Experience CP3 | Hybrid | Bell | score 2 below 4
+6 | Gestionnaire Sr, expérience client | Onsite | Bell | score 2 below 4
+6 | Senior Product Manager, Google Workspace | Onsite | Google | score 2 below 4
 6 | Area Support Lead Crisis Prevention Man… | Onsite | Microsoft | score 2 below 4
-6 | Commissioning Manager | Onsite | Microsoft | score 2 below 4
-6 | CME Sales Infrastructure Manager | Onsite | Impactiva | exclude word 'sales' but title has a tech word
-6 | Manager, Delivery - CX AI | Hybrid | TELUS Digital | score 3 below 4
-6 | T-Ads Sr. Project Manager | Onsite | T-Mobile | score 3 below 4
-6 | Customer Support Manager | Onsite | Motorola Solutions | score 2 below 4
-6 | Leader, Systems Engineering | Onsite | Cisco | score 2 below 4
+6 | Senior Manager, Strategic & Negotiations | Onsite | Bell | score 2 below 4
 
 DROPPED SAMPLES (to check nothing good is lost)
 - missing role: 102 total; examples:
-    Enterprise Collection Advisor | Onsite | Vodafone | missing role keyword
-    AVP, Information Technology Service Man… | Onsite | Sunlife | missing role keyword
-    Procurement Engineer – Civil (Arabic Sp… | Onsite | Brightway photocopi… | missing role keyword
-    Senior Expert - Technical Office | Onsite | malomatia | missing role keyword
-    Supervisor, Transportation - 1st Shift | Onsite | GXO Logistics | missing role keyword
-    Engineering Maintenance Planning Officer | Onsite | The Emirates Group | missing role keyword
-- seniority: 21 total; examples:
-    Client Partner, Resources - Toronto | Hybrid | Slalom Consulting | no seniority word i…
-    Vendor and Plant Operations Supervisor … | Onsite | Hunter Communicatio… | no seniority word i…
-    Children's Residential Care Licensing C… | Remote | Cellcom Inc | no seniority word i…
-    Human Resources Officer | International… | Onsite | World Food Programme | no seniority word i…
+    Sr. Consultant | Onsite | Visa | missing role keyword
+    Machine Operator | Onsite | SYSTEMAIR | missing role keyword
+    Concierge Agent | Onsite | Best Plaza West Bay… | missing role keyword
+    Senior Expert - GRC | Onsite | malomatia | missing role keyword
+    IT Supervisor | Onsite | Earth Hotels | missing role keyword
+    Technical Business Analyst | Onsite | TO THE NEW | missing role keyword
+- seniority: 20 total; examples:
+    Customer Service Assistant (Delivery Op… | Onsite | Chinese Palace Rest… | no seniority word i…
     Careers Counsellor | Onsite | Star International … | no seniority word i…
+    Research Operations Associate | Onsite | Delivery Hero | no seniority word i…
+    Vendor and Plant Operations Supervisor … | Onsite | Hunter Communicatio… | no seniority word i…
+    Regional Sales Coordinator - Central Ca… | Onsite | BBA inc. | no seniority word i…
     Field Operations Supervisor | Onsite | Omni Fiber | no seniority word i…
-- exclude word: 94 total; examples:
-    Logistics Executive | Onsite | Innomotics Contract… | exclude word: logis…
-    Country Manager - Food Services | Onsite | talabat | exclude word: food
-    Director of Global Procurement – Venue … | Remote | Live Nation | exclude word: procu…
-    Supply Chain and Planning Manager | Hybrid | SWEGON | exclude word: suppl…
-    Store Director - Flex | Onsite | Maverik | exclude word: store
-    Sr. Manager, Procurement, Burger King &… | Onsite | Tim Hortons | exclude word: procu…
-- score 0: 149 total; examples:
-    Manager Wholesale Voice, Roaming & Mess… | Onsite | du | score 0: no role or…
-    Morgan Stanley Wealth Management Canada… | Onsite | Morgan Stanley | score 0: no role or…
-    Associate Director, Quantity Surveying,… | Onsite | Gleeds | score 0: no role or…
-    Regional Technical Lead Robotics | Onsite | MVA International H… | score 0: no role or…
-    Senior Director Audit Transformation Of… | Hybrid | Manulife | score 0: no role or…
-    Head of Credit Risk | Hybrid | Questrade Financial… | score 0: no role or…
+- exclude word: 75 total; examples:
+    Senior Construction Manager | Hybrid | Mace | exclude word: const…
+    National Program Sales Manager, US Carr… | Onsite | Apple | exclude word: sales
+    Assistant Director of Food & Beverage | Onsite | Raffles Hotels & Re… | exclude word: assis…
+    Senior Operations Manager, Supply Chain | Onsite | Domino's | exclude word: suppl…
+    Senior Manager, Safety and Risk | Remote | Throne Labs | exclude word: safety
+    Finance Manager | Remote | Norton Rose Fulbrig… | exclude word: finan…
+- score 0: 145 total; examples:
+    Technical Manager - Head of Rigging | Onsite | Encore Global | score 0: no role or…
+    Director of Banquets & Catering | Onsite | Kempinski Hotels | score 0: no role or…
+    Programme Manager | Onsite | BSL | score 0: no role or…
+    Senior / Lead Cost Manager - Data Centre | Onsite | Turner & Townsend P… | score 0: no role or…
+    Head of Internal Shari'ah Audit UAE | Remote | HSBC | score 0: no role or…
+    Technical Director | Onsite | Al Waha For Cars | score 0: no role or…
