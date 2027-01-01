@@ -1,98 +1,98 @@
-RUN SUMMARY 2026-12-31
+RUN SUMMARY 2027-01-01
 
 SITES
-linkedin: 312 jobs from 21/40 searches (used)
-indeed: 334 jobs from 32/40 searches (used)
+linkedin: 267 jobs from 17/40 searches (used)
+indeed: 327 jobs from 32/40 searches (used)
 bayt: 0 jobs from 0/4 searches (skipped)
 google: 0 jobs from 0/4 searches (skipped)
 glassdoor: 0 jobs from 0/4 searches (skipped)
 zip_recruiter: 0 jobs from 0/4 searches (skipped)
 
 FILTERS
-Total after removing duplicates: 546
+Total after removing duplicates: 499
 Dropped for missing role keyword: 100
 Dropped for seniority: 21
-Dropped for employment type: 11
-Dropped for exclude words: 51
-Rescued to MAYBE (exclude word but tech title): 3
-Dropped, score 0 (no evidence): 99
-Moved to MAYBE list (score 1-3): 199
-Strong matches before merging repeats: 65
-Merged repeated jobs: 5
-Final strong matches: 60
-Final maybe list: 195
+Dropped for employment type: 10
+Dropped for exclude words: 48
+Rescued to MAYBE (exclude word but tech title): 2
+Dropped, score 0 (no evidence): 92
+Moved to MAYBE list (score 1-3): 178
+Strong matches before merging repeats: 50
+Merged repeated jobs: 2
+Final strong matches: 48
+Final maybe list: 175
   Priority companies: 4
-  Industry verified: 47
-  Score 5 or more: 51
+  Industry verified: 41
+  Score 5 or more: 41
 
-REGIONS (strong matches): USA 37, Canada 14, KSA 6, UAE 3
-SCORES: 9:3, 7:10, 6:21, 5:17, 4:9
+REGIONS (strong matches): USA 22, Canada 14, UAE 6, KSA 6
+SCORES: 9:4, 7:10, 6:15, 5:12, 4:7
 
 TOP 15 (score | title | workplace | company | location)
-9 | Delivery Practice Manager, AWS Industri… | Onsite | Amazon Web Services… | Houston, TX, USA
-9 | Manager, Technical Program Management F… | Onsite | Amazon Web Services… | Atlanta, GA, USA | …
+9 | Technical Infrastructure Program Manage… | Onsite | Amazon Web Services… | Seattle, WA, USA
+9 | Manager, Technical Program Management F… | Onsite | Amazon Web Services… | Atlanta, GA, USA
 9 | Program Manager III, Enterprise Infrast… | Onsite | Google | New York, NY, USA
+9 | Crisis and Resilience Regional Manager,… | Onsite | Google | Dubai, Dubai, Unite…
+7 | IT Major Incident Manager | Onsite | Xad Technologies | Dubai, Dubai, Unite…
 7 | Operations Manager, Distributed Cloud —… | Onsite | Oracle | Dubai, Dubai, Unite…
+7 | IT Major Incident Manager – Digital Pay… | Onsite | Xad Technologies | Dubai, Dubai, Unite…
 7 | Manager, Managed Services Operations | Onsite | NTT DATA, Inc. | Riyadh, Riyadh, Sau…
 7 | Manager, Managed Services Operations | Onsite | NTT DATA | الرياض, S01, Saudi …
-7 | Major Incident Manager | Hybrid | Sunlife | North York, Ontario…
 7 | Cloud and Security Operations Manager | Remote | Wesdome Gold Mines | Toronto, Ontario, C…
+7 | Major Incident Manager | Hybrid | Sunlife | North York, Ontario…
 7 | Project Manager – Telecom Infrastructure | Onsite | Digital Era | Riyadh, Riyadh, Sau…
 7 | IT Infrastructure Project Manager | Hybrid | GLASSHOUSE SYSTEMS | Toronto, ON, Canada
-7 | Security Delivery Experts Manager | Onsite | Microsoft | Redmond, WA, USA
-7 | Sr. Director, Infrastructure Operations | Hybrid | McKesson | Mississauga, Ontari…
-7 | Sr Manager Infrastructure & Platform Op… | Hybrid | Pet Valu | Markham, Ontario, C…
-6 | Manager, Network Services | Remote | Canadian Blood Serv… | Toronto, Ontario, C…
-6 | Infrastructure and Cloud Operations Lead | Onsite | Aculocity | Birmingham, AL, USA
+7 | Senior Program Manager - AI Infrastruct… | Onsite | Dell Technologies | Dubai, Dubai, Unite…
+6 | Manager, Network Services | Onsite | Canadian Blood Serv… | Brampton, Ontario, …
 
 LOWEST 8 STRONG MATCHES
-4 | Senior Manager Service Delivery Managem… | Onsite | Regeneron | Unverified
-4 | Director of IT - Infrastructure and Ope… | Onsite | Stability Technology | Unverified
+5 | Sr. Director, Infrastructure Operations | Onsite | McKesson | Unverified
+4 | Service Operations Manager | Onsite | CACI International … | Unverified
+4 | Senior Manager - Offensive Security Ope… | Remote | CVS Health | Verified
 4 | Wireline Service Delivery & Support Man… | Onsite | CC3 Solutions | Unverified
-4 | Senior Manager Infrastructure Service D… | Onsite | Health Care Service… | Unverified
+4 | Incident and Escalation Manager | Onsite | DDN | Unverified
+4 | Manager, Regional Security Operations | Onsite | Snap Inc. | Verified
+4 | Senior Manager , Security Operations Ce… | Remote | CVS Health | Verified
 4 | Director, Global IT Service Delivery | Onsite | STERIS | Unverified
-4 | Incident Management Director | Onsite | The Depository Trus… | Unverified
-4 | Regional Service Delivery Manager (RSDM) | Onsite | GovCIO | Unverified
-4 | Technical Program Manager - Network | Onsite | ByteDance | Unverified
 
 TOP 10 MAYBE (score | title | workplace | company | why)
 9 | Program Manager, Data Center Constructi… | Onsite | Google | exclude word 'construction' but title has a tech word
+7 | Bilingual Senior Project Manager | Onsite | TELUS | score 3 below 4
 7 | Senior Engagement Manager, Professional… | Onsite | Amazon Web Services… | score 3 below 4
-7 | Sr Account Executive, Professional Serv… | Hybrid | Amazon Web Services | score 3 below 4
-7 | Gestionnaire de Mandats | Engagement Ma… | Onsite | Amazon Web Services… | score 3 below 4
-7 | Senior Customer Success Manager (Transf… | Onsite | Amazon Web Services… | score 3 below 4
 7 | Principal Account Executive, Profession… | Hybrid | Amazon Web Services | score 3 below 4
+7 | Sr Account Executive, Professional Serv… | Hybrid | Amazon Web Services | score 3 below 4
 7 | Senior Technical Project Manager | Onsite | TELUS Health | score 3 below 4
+6 | Senior Manager, Strategic & Negotiations | Onsite | Bell | score 2 below 4
 6 | Sr. Technical Account Manager, Enterpri… | Onsite | Amazon Web Services… | score 2 below 4
 6 | Gestionnaire principal, stratégie et né… | Onsite | Bell | score 2 below 4
-6 | Senior Manager, Strategic & Negotiations | Onsite | Bell | score 2 below 4
+6 | Manager II, Retail Wireless Network Ope… | Onsite | EchoStar Corporation | exclude word 'retail' but title has a tech word
 
 DROPPED SAMPLES (to check nothing good is lost)
 - missing role: 100 total; examples:
-    Senior Information Security Officer | Onsite | Synnect Group L.L.C… | missing role keyword
-    Call Center Supervisor | Onsite | Telvero | missing role keyword
-    SERVER/DISHWASHER | Onsite | Cardinal Senior Liv… | missing role keyword
-    Bakery Service Associate | Onsite | T&T Supermarket | missing role keyword
+    Senior Waiter | Onsite | THE STABLES- BAR/RE… | missing role keyword
+    Engineering Systems | Onsite | The Emirates Group | missing role keyword
+    Property Coordinator | Onsite | Driven Properties | missing role keyword
+    Senior Planning Enigneer | Onsite | Technip Energies | missing role keyword
     Procurement Officer (Temporary Contract) | Onsite | University of Wollo… | missing role keyword
-    Supervisor Patient Access | Onsite | Atrium Health | missing role keyword
+    Bio-Medical Engineering Coordinator | Onsite | BPO PLUS | missing role keyword
 - seniority: 21 total; examples:
+    Oracle Cloud OM/Logistics | Onsite | NTT DATA | no seniority word i…
+    Project Coordinator - Commercial Operat… | Remote | Flynn Group of Comp… | no seniority word i…
+    Incident Management Engineer - Bilingua… | Onsite | Amazon Web Services… | no seniority word i…
+    FedEx Delivery (Part-Time/Own Vehicle) … | Onsite | Roman Deliveries Inc | no seniority word i…
     Student, Operations & Sustainability (S… | Hybrid | OMERS | no seniority word i…
-    Oracle Cloud SCM | Onsite | NTT DATA | no seniority word i…
-    Network & Systems Administrator | Remote | Blackstone Energy | no seniority word i…
-    Patient Care Technician | Onsite | What's Good Inc. | no seniority word i…
-    Support and Care Navigator | Onsite | WellFort | no seniority word i…
-    Oracle Cloud Finance | Onsite | NTT DATA | no seniority word i…
-- exclude word: 51 total; examples:
-    Logistics Optimization Manager | Onsite | HungerStation | هنق… | exclude word: logis…
-    Manager I, OpEx Accounting | Remote | Instacart | exclude word: accou…
-    Senior Supply Chain Manager | Onsite | 7-Eleven | exclude word: suppl…
-    Procurement Manager - Nursery/Landscape | Onsite | DESIGNSMITH BUILD C… | exclude word: procu…
-    Retail Fit-out and Facilities Manager | Onsite | Toy Station General… | exclude word: retail
-    Sales Lead Manager | Onsite | XM | exclude word: sales
-- score 0: 99 total; examples:
-    Advisory / Consultancy Manager | Onsite | TÜV SÜD | score 0: no role or…
-    Team Lead, Client Services | Onsite | Spectrum Health Car… | score 0: no role or…
-    Senior Manager - Transformation Archite… | Onsite | EY | score 0: no role or…
-    Senior Director, Patient Experience Cen… | Remote | Sodexo | score 0: no role or…
-    Director - IT Field Services | Onsite | Skanska | score 0: no role or…
-    Head, Treasury Advisory, Solutions and … | Onsite | BMO Financial Group | score 0: no role or…
+    Oracle Cloud P2P | Onsite | NTT DATA | no seniority word i…
+- exclude word: 48 total; examples:
+    Showroom Lead & Senior Sales / Design C… | Onsite | Crystal House | exclude word: sales
+    Senior Property Manager | Onsite | Driven Properties | exclude word: prope…
+    CHANNEL SALES MANAGER – KSA | Onsite | Keyston Distribution | exclude word: sales
+    Business Sales & Delivery Leader-SAP | Hybrid | IBM | exclude word: sales
+    Assistant Manager - Plant & Lifting Equ… | Onsite | Venco Imtiaz Contra… | exclude word: assis…
+    Head of Department - Civil, Structural … | Onsite | Worley | exclude word: civil
+- score 0: 92 total; examples:
+    Manager IT - Enterprise Architecture & … | Onsite | Qatar Airways | score 0: no role or…
+    Senior IT Manager (Group) | Onsite | Solid Mix Concrete … | score 0: no role or…
+    Key Account Manager | Onsite | LINKS CONSULTANTS | score 0: no role or…
+    Product Manager – OneInvest | Remote | OneBullEx | score 0: no role or…
+    Manager, Distribution Center - Canada | Onsite | Southwire Canada | score 0: no role or…
+    Senior Manager of Environmental Services | Onsite | TriStar Health | score 0: no role or…
